@@ -1,10 +1,19 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace CorretoraImobiliaria.Domain.Entities
 {
     public class Proprietario
     {
         public int Id { get; set; }
+
+        [Required]
         public string Nome { get; set; } = null!;
+
+        [Required]
         public string Telefone { get; set; } = null!;
+
+        [Required]
+        [MaxLength(11)]
         public string CPF { get; set; } = null!;
 
         public Proprietario() { }
