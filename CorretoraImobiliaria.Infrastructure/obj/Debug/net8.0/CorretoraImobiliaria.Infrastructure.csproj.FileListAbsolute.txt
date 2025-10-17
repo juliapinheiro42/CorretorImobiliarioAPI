@@ -9,6 +9,7 @@ C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8
 C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.AssemblyInfoInputs.cache
 C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.AssemblyInfo.cs
 C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.sourcelink.json
 C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\Corretor.6D173DA3.Up2Date
 C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.dll
 C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\refint\CorretoraImobiliaria.Infrastructure.dll

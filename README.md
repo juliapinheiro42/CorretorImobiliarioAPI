@@ -1,13 +1,12 @@
 # 🏠 Corretora Imobiliária API
 
-API para gerenciamento de **imóveis** e **proprietários**, desenvolvida em **ASP.NET Core** com **PostgreSQL** e documentação via **Swagger**.
+API para gerenciamento de **imóveis** e **proprietários**, desenvolvida em **ASP.NET Core** com **MySQL** e documentação via **Swagger**.
 
 ---
 
 ## 🚀 Tecnologias
 
 - ![.NET](https://img.shields.io/badge/.NET-7-blue)
-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-blue)
 - ![Entity Framework Core](https://img.shields.io/badge/EF%20Core-7-green)
 - ![Swagger](https://img.shields.io/badge/Swagger-API-yellow)
 
@@ -45,7 +44,7 @@ cd CorretoraImobiliaria
 ```json
 {
   "ConnectionStrings": {
-    "DefaultConnection": "Host=localhost;Database=CorretoraImobiliaria;Username=seu_usuario;Password=sua_senha"
+    "DefaultConnection": "Host=localhost;Database=CorretoraImobiliaria;Username=root;Password=root"
   }
 }
 ```
@@ -70,8 +69,8 @@ dotnet ef database update
 dotnet run
 ```
 
-- API disponível em: `https://localhost:5001`
-- Swagger: `https://localhost:5001/swagger`
+- API disponível em: `https://localhost:5036`
+- Swagger: `https://localhost:5036/swagger`
 
 ---
 
@@ -89,8 +88,7 @@ Acesse `/swagger` para testar todos os endpoints diretamente no navegador.
 ```csharp
 builder.Services.AddScoped<ImovelRepository>();
 builder.Services.AddScoped<ProprietarioRepository>();
-builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+
 ```
 
 ---

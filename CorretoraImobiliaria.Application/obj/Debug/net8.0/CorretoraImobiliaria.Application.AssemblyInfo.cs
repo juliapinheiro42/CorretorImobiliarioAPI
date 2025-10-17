@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorretoraImobiliaria.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a55f0f7a300793bb9be95bcedb59e8b3d326407d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorretoraImobiliaria.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorretoraImobiliaria.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

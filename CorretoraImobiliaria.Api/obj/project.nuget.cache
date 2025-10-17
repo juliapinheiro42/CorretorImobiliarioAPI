@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "x9pS2eksXxWZZ6ZbF3C805tETBAGe7foprntqALkRs7joes48AIgvU42T5nBH8cXuP/fxFsJQ5a6PdrhAFhvxg==",
+  "dgSpecHash": "vwCo8PPrpsB24FAlscF4I/HPlyE+mvh8rKzxX8TM2KSAS6kMi4/3lFVa9nCU3fs64R02OnUEH+Lw42xA6kztQA==",
   "success": true,
   "projectFilePath": "C:\\Users\\julia\\Desktop\\Poo-C#\\CorretoraImobiliaria.Api\\CorretoraImobiliaria.Api.csproj",
   "expectedPackageFiles": [
@@ -33,8 +33,10 @@
     "C:\\Users\\julia\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.10\\microsoft.extensions.primitives.9.0.10.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\microsoft.openapi\\1.4.3\\microsoft.openapi.1.4.3.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
+    "C:\\Users\\julia\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\npgsql\\9.0.3\\npgsql.9.0.3.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\9.0.4\\npgsql.entityframeworkcore.postgresql.9.0.4.nupkg.sha512",
+    "C:\\Users\\julia\\.nuget\\packages\\pomelo.entityframeworkcore.mysql\\9.0.0\\pomelo.entityframeworkcore.mysql.9.0.0.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\swashbuckle.aspnetcore\\6.4.0\\swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
     "C:\\Users\\julia\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.4.0\\swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
