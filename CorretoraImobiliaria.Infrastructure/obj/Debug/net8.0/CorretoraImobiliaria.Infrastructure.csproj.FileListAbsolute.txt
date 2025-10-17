@@ -1,0 +1,17 @@
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\bin\Debug\net8.0\CorretoraImobiliaria.Infrastructure.deps.json
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\bin\Debug\net8.0\CorretoraImobiliaria.Infrastructure.runtimeconfig.json
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\bin\Debug\net8.0\CorretoraImobiliaria.Infrastructure.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\bin\Debug\net8.0\CorretoraImobiliaria.Infrastructure.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\bin\Debug\net8.0\CorretoraImobiliaria.Domain.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\bin\Debug\net8.0\CorretoraImobiliaria.Domain.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.AssemblyInfo.cs
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\Corretor.6D173DA3.Up2Date
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\refint\CorretoraImobiliaria.Infrastructure.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\CorretoraImobiliaria.Infrastructure.genruntimeconfig.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Infrastructure\obj\Debug\net8.0\ref\CorretoraImobiliaria.Infrastructure.dll

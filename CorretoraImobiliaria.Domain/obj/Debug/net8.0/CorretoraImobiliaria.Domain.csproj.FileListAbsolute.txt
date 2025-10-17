@@ -1,0 +1,11 @@
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\bin\Debug\net8.0\CorretoraImobiliaria.Domain.deps.json
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\bin\Debug\net8.0\CorretoraImobiliaria.Domain.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\bin\Debug\net8.0\CorretoraImobiliaria.Domain.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\CorretoraImobiliaria.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\CorretoraImobiliaria.Domain.AssemblyInfoInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\CorretoraImobiliaria.Domain.AssemblyInfo.cs
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\CorretoraImobiliaria.Domain.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\CorretoraImobiliaria.Domain.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\refint\CorretoraImobiliaria.Domain.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\CorretoraImobiliaria.Domain.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Domain\obj\Debug\net8.0\ref\CorretoraImobiliaria.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Application.deps.json
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Application.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Application.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Domain.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Infrastructure.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Domain.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\bin\Debug\net8.0\CorretoraImobiliaria.Infrastructure.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.csproj.AssemblyReference.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.AssemblyInfoInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.AssemblyInfo.cs
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\Corretor.9CC51AC4.Up2Date
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\refint\CorretoraImobiliaria.Application.dll
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\CorretoraImobiliaria.Application.pdb
+C:\Users\julia\Desktop\Poo-C#\CorretoraImobiliaria.Application\obj\Debug\net8.0\ref\CorretoraImobiliaria.Application.dll
